@@ -258,7 +258,7 @@ Most major systems can also be individually enabled or disabled.
 
 ## Requirements
 
-- **Paper 26.3** (≤1.21.11 wont be supported)
+- **Paper 26.4** (≤1.21.11 wont be supported)
 - **Java 25**
 - **Vault** is optional, but required for economy
 - A Vault-compatible economy plugin (e.g. **EssentialsX**) for eco features
@@ -270,6 +270,6 @@ Most major systems can also be individually enabled or disabled.
 
 ---
 
-Description updated on **December 1, 2026** with version **0.0.1-EarlyAccess.2**.
+This is upgraded plugin with roots of Legends of the North.
 
-Developed by Wejkey. This is upgraded plugin with roots of Legends of the North.
+Developed by Wejkey. Description updated on **December 9, 2026** with version **0.0.1-EarlyAccess.3**. [Support Server](https://discord.com/invite/czN4scgFjh)
