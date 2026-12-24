@@ -23,8 +23,6 @@ Your character develops as you play. Fighting improves your combat skills, explo
 - **Fishing** with 22 fish species and 6 rarity levels
 - **Fast Travel, Codex, achievements, exploration discoveries, temperature, frostbite, injuries, carry weight**, and more
 
----
-
 ## Character creation
 
 When creating your character, you choose one of nine races:<br>
@@ -241,7 +239,6 @@ Create a party of up to 4 players and progress together. Parties have their own 
 
 ![Party](https://github.com/wejkey/RW-Releases/raw/main/showcase/Party.gif)
 
----
 
 ## Configuration
 
@@ -272,4 +269,6 @@ You can customize progression rates, skill XP, enemy scaling, difficulty, equipm
 
 This is upgraded plugin with roots of Legends of the North.
 
-Developed by Wejkey. Description updated on **December 22, 2026** with the upcoming version **0.0.1-EarlyAccess.4**.
+Developed by Wejkey. Description updated on **December 22, 2026** with the upcoming version **0.0.1-EarlyAccess.4**
+
+(Development of this version started on Dec 12, 2026).
